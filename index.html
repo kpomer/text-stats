@@ -1,0 +1,31 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text Stats</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 class="main-hdr">Text Stats</h1>
+    <div class="div-counts">
+      <p class="countValue" id="wordCount">Word Count: 0</p>
+      <p class="countValue" id="characterCount">Character Count: 0</p>
+    </div>
+    <div class="div-input">
+      <textarea
+        class="inputBox"
+        id="inputField"
+        placeholder="Enter Your Text..."
+      ></textarea>
+    </div>
+    <div class="div-buttons">
+      <button class="btn" id="resetButton">Reset</button>
+      <button class="btn" id="copyButton">Copy to Clipboard</button>
+      <p id="copyStatus"></p>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>

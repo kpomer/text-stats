@@ -1,0 +1,21 @@
+/* style.css */
+
+* {
+  font-family: "Courier New", Courier, monospace;
+}
+
+.inputBox {
+  width: 80vw;
+  height: 40vh;
+}
+
+.btn {
+  color: white;
+  background-color: black;
+  box-shadow: 10px 10px 0 green;
+  padding: 10px;
+}
+
+div {
+  margin: 15px;
+}
