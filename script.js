@@ -43,12 +43,22 @@ function updateCounts() {
     words = trimmedText.split(/\s+/).length;
   }
 
+  //Line Count
+  let lines = 0;
+  if (inputValue === "") {
+    lines = 0;
+  } else {
+    lines = inputValue.split(/\n+/).length;
+  }
+
   //Character Count
   const characters = inputValue.length;
 
   const wordCountElement = document.getElementById("wordCount");
+  const lineCountElement = document.getElementById("lineCount");
   const charCountElement = document.getElementById("characterCount");
 
   wordCountElement.innerHTML = `Word Count: ${words}`;
+  lineCountElement.innerHTML = `Line Count: ${lines}`;
   charCountElement.innerHTML = `Character Count: ${characters}`;
 }
